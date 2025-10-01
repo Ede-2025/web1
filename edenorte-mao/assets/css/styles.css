@@ -247,25 +247,23 @@ a:hover {
 
 .card__icon-wrapper {
     margin: 0 auto 1.5rem auto;
-    width: 80px;
-    height: 80px;
-    border-radius: 50%;
+    min-height: 100px;
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: var(--brand-900);
-    color: var(--card);
+}
+
+.card__profile-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
 }
 
 .card__icon {
     width: 40px;
     height: 40px;
 }
-/* Specific icon color overrides */
-.card:nth-child(2) .card__icon-wrapper { background-color: var(--success-600); }
-.card:nth-child(3) .card__icon-wrapper { background-color: var(--brand-700); }
-.card:nth-child(4) .card__icon-wrapper { background-color: var(--brand-500); }
-
 
 .card__title {
     font-size: 1.25rem;
@@ -274,10 +272,9 @@ a:hover {
 }
 
 .card__placeholder {
-    height: 2px;
-    background-color: var(--border-color);
-    width: 50px;
-    margin: 0.75rem auto 1.5rem auto;
+    color: var(--text-500);
+    min-height: 2.5em;
+    margin: 0.5rem auto 1rem auto;
 }
 
 /* === SLIDER SECTION === */
