@@ -16,32 +16,40 @@
                         <div class="card__icon-wrapper">
                             <img src="assets/img/icono.png" alt="Foto de perfil" class="card__profile-img">
                         </div>
-                        <h3 class="card__title">Gestión Comercial</h3>
-                        <p class="card__placeholder">Jefe de Departamento</p>
+                        <div class="card__content">
+                            <h3 class="card__title">Gestión Comercial</h3>
+                            <p class="card__placeholder">Jefe de Departamento</p>
+                        </div>
                         <a href="mailto:gestion.comercial@example.com" class="btn btn--pill">Contactar</a>
                     </div>
                     <div class="card">
                         <div class="card__icon-wrapper">
                             <img src="assets/img/icono.png" alt="Foto de perfil" class="card__profile-img">
                         </div>
-                        <h3 class="card__title">Gestión Cobranza</h3>
-                        <p class="card__placeholder">Jefe de Departamento</p>
+                        <div class="card__content">
+                            <h3 class="card__title">Gestión Cobranza</h3>
+                            <p class="card__placeholder">Jefe de Departamento</p>
+                        </div>
                         <a href="mailto:gestion.cobranza@example.com" class="btn btn--pill">Contactar</a>
                     </div>
                     <div class="card">
                         <div class="card__icon-wrapper">
                            <img src="assets/img/icono.png" alt="Foto de perfil" class="card__profile-img">
                         </div>
-                        <h3 class="card__title">Lectura y Distr</h3>
-                        <p class="card__placeholder">Jefe de Departamento</p>
+                        <div class="card__content">
+                            <h3 class="card__title">Lectura y Distr</h3>
+                            <p class="card__placeholder">Jefe de Departamento</p>
+                        </div>
                         <a href="mailto:lectura.distr@example.com" class="btn btn--pill">Contactar</a>
                     </div>
                     <div class="card">
                          <div class="card__icon-wrapper">
                             <img src="assets/img/icono.png" alt="Foto de perfil" class="card__profile-img">
                         </div>
-                        <h3 class="card__title">Centro Técnico</h3>
-                        <p class="card__placeholder">Jefe de Departamento</p>
+                        <div class="card__content">
+                            <h3 class="card__title">Centro Técnico</h3>
+                            <p class="card__placeholder">Jefe de Departamento</p>
+                        </div>
                         <a href="mailto:centro.tecnico@example.com" class="btn btn--pill">Contactar</a>
                     </div>
                 </div>
